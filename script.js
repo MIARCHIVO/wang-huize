@@ -2,7 +2,7 @@
 const CONFIG = {
   miarchivo: { name: "MIARCHIVO", handle: "miarchivo7", stats: [2, 6, 2],
     bio: "un mundo hecho de ideas y píxeles.\nbienvenidos a mi pequeño archivo. 💙",
-    posts: [["Global Forest Intelligence", "https://globalforestintelligence.vercel.app/"], ["Christmas Village"]] },
+    posts: [["Global Forest Intelligence", "https://globalforestintelligence.vercel.app/"], ["Christmas Village", "https://christmas-village-sand.vercel.app/"]] },
   fotomaton: { name: "FOTOMATÓN", handle: "fotomaton.7", stats: [17, 6, 2], bio: "📷",
     posts: [["Flower stall"], ["Stone walls below a hill"], ["Harry Potter shop at King's Cross"], ["Framed photos in an exhibition"], ["Thatched cottages"], ["Swans on the water"], ["Big Ben"], ["Gallery hall with portraits"], ["Aquarium"], ["Moon behind clouds"], ["Meteors across the Milky Way"], ["Full moon"], ["A single meteor"], ["Petronas Towers at night"], ["Kawah Putih crater lake"], ["Half-timbered houses"], ["Temple gate and pagoda"]] }
 };
